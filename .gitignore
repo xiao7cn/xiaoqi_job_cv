@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+public/resume-ark-extension.zip
+.env*
+*.log
+.cache/
+web/
+*.pem
+*.key

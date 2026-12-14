@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "简历方舟 · 投递助手",
+  "description": "在选定的招聘职位页填写资料，附加简历并按授权投递。",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html" }
+}

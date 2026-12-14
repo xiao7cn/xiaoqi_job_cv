@@ -1,0 +1,41 @@
+.remote-screen {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background: radial-gradient(ellipse at 75% 10%, #dfebff, transparent 65%), #f4f7fc;
+}
+.remote-expired {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  overflow: auto;
+}
+.remote-login {
+  width: min(410px, 100%);
+  padding: 36px;
+  box-shadow: 0 16px 64px #1b427011;
+}
+.remote-login .brand {
+  padding: 0;
+  height: auto;
+  margin: 0 0 28px;
+}
+.remote-login h1 {
+  font-size: 23px;
+}
+.remote-login p {
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 12px 0;
+  color: #65758f;
+}
+.remote-login .btn {
+  width: 100%;
+  margin-top: 22px;
+  height: 44px;
+}
+.remote-warning {
+  gap: 12px;
+  flex-wrap: wrap;
+}
